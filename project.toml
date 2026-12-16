@@ -14,3 +14,7 @@ exclude = [
 [[io.buildpacks.build.env]]
 name = 'BP_OCI_SOURCE'
 value = 'https://github.com/tmm-tanzu/tanzu-java-web-app'
+
+[[io.buildpacks.build.env]]
+name = 'BP_JVM_VERSION'
+value = '21'
